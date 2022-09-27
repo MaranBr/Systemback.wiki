@@ -1,0 +1,7 @@
+- System backup
+- System copy
+- System install
+- System repair
+- System restore
+- System upgrade
+- Live system create
