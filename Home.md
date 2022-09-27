@@ -1,4 +1,6 @@
-![Systemback](https://github.com/MaranBr/Systemback/blob/main/systemback/icons/256x256/systemback.png)
+<p align="center">
+  <img src="https://github.com/MaranBr/Systemback/blob/main/systemback/icons/256x256/systemback.png">
+</p>
 
 Welcome to the Systemback wiki!
 
