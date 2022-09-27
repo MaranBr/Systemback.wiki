@@ -1,4 +1,4 @@
-Systemback has several useful features, as described below:
+Systemback has several useful features, some of which are described below:
 
 - System backup
 - System copy
