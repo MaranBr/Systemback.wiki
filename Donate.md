@@ -10,4 +10,4 @@ or
 
 By scanning the QR Code below.
 
-![QR Code](https://github.com/MaranBr/Systemback/blob/main/.donate/image/MaranBr.png "Scan to Donate Here")
+![QR Code](https://github.com/MaranBr/Systemback/blob/main/.utils/images/systemback_donate.png "Scan to Donate Here")
