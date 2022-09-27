@@ -1,0 +1,1 @@
+You can get the latest builds on the [release page](https://github.com/MaranBr/Systemback/releases).
