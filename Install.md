@@ -17,8 +17,4 @@ If there are dependency issues, install the missing dependencies with the follow
 $ sudo apt-get install -f
 ```
 
-Then install the Systemback packages again:
-
-```
-$ sudo dpkg -i *.deb
-```
+Then install the Systemback packages again.
