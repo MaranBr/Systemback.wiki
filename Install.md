@@ -1,10 +1,7 @@
 **Install Systemback**
 
-In the Systemback root directory, run dpkg command to install the packages:
+Run the dpkg command to install the packages:
 
-```
-$ cd Systemback
-```
 ```
 $ sudo dpkg -i *.deb
 ```
