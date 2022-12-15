@@ -1,5 +1,8 @@
 All updates to the Systemback main build will be documented in this file.
 
+- **1.8.702**
+  - Fix swap partition creation
+
 - **1.8.701**
   - Add support to create the bios_grub partition
   - Change the default partitioning scheme from MBR to GPT
