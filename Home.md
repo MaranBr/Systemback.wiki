@@ -12,6 +12,6 @@ Systemback makes it easy to create backups of the system, configuration files, a
 * [Features](https://github.com/MaranBr/Systemback/wiki/Features)
 * [Requirements](https://github.com/MaranBr/Systemback/wiki/Requirements)
 * [Downloads](https://github.com/MaranBr/Systemback/wiki/Downloads)
-* [Build from Source](https://github.com/MaranBr/Systemback/wiki/Build-from-Source)
+* [Building](https://github.com/MaranBr/Systemback/wiki/Build-from-Source)
 * [Installation](https://github.com/MaranBr/Systemback/wiki/Installation)
 * [Changelog](https://github.com/MaranBr/Systemback/wiki/Changelog)
