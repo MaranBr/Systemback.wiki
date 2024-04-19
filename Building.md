@@ -1,4 +1,4 @@
-**Build Dependencies**
+**Dependencies**
 
 
 Install all dependencies needed to compile the source code using the command below:
