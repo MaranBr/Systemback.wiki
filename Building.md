@@ -4,7 +4,7 @@
 Install all dependencies needed to compile the source code using the command below:
 
 ```
-$ sudo apt-get install build-essential debhelper devscripts libblkid-dev libmount-dev libncursesw5-dev libparted-dev qtbase5-dev qttools5-dev-tools git-all gnupg
+$ sudo apt-get install build-essential debhelper devscripts libblkid-dev libmount-dev libncurses-dev libparted-dev qtbase5-dev qttools5-dev-tools git-all gnupg
 ```
 
 **Generate GPG Key**
