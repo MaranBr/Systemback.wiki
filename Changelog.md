@@ -1,5 +1,11 @@
 All updates to the Systemback main build will be documented in this file.
 
+- **1.8.703**
+  - Add support for Linux Mint 22
+  - Update flags for gcc/g++ 13 compiler
+  - Update libncursesw5-dev to libncurses-dev
+  - Update EFI boot files
+
 - **1.8.702**
   - Fix swap partition creation
 
